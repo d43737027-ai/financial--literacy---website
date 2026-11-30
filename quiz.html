@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Financial literacy: saving, investing, banking and quizzes">
+  <title>Quiz | Rupee Basics</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">&#8377; Rupee Basics</a>
+    <button id="menuBtn" class="menu-btn" aria-expanded="false" aria-controls="mainNav">&#9776; Menu</button>
+    <nav id="mainNav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="saving.html">Saving</a></li>
+        <li><a href="investing.html">Investing</a></li>
+        <li><a href="banking.html">Banking</a></li>
+        <li><a href="quiz.html" class="active" aria-current="page">Quiz</a></li>
+        <li><a href="glossary.html">Glossary</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <button id="themeBtn" class="theme-btn">Dark mode</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Financial quiz</h1>
+      <p>Pick a topic. You have 20 seconds for each question.</p>
+    </section>
+
+    <section class="panel">
+      <form id="startForm" novalidate>
+        <label for="player">Your name</label>
+        <input type="text" id="player" required>
+        <small class="error" id="playerError"></small>
+        <fieldset>
+          <legend>Topic</legend>
+          <label><input type="radio" name="topic" value="saving" checked> Saving</label>
+          <label><input type="radio" name="topic" value="investing"> Investing</label>
+          <label><input type="radio" name="topic" value="banking"> Banking</label>
+        </fieldset>
+        <button class="btn" type="submit">Start quiz</button>
+      </form>
+
+      <div id="quizBox" hidden>
+        <p class="quiz-info"><span id="progress"></span><span id="timer"></span></p>
+        <progress id="bar" max="5" value="0">Progress</progress>
+        <h2 id="question"></h2>
+        <div id="options" class="options"></div>
+        <p id="feedback" aria-live="polite"></p>
+        <button id="nextBtn" class="btn" hidden>Next</button>
+      </div>
+
+      <div id="scoreBox" hidden>
+        <h2>Your result</h2>
+        <p id="score"></p>
+        <p id="best"></p>
+        <button id="retryBtn" class="btn">Try again</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Rupee Basics. A student project for education only, not financial advice.</p>
+    <p><a href="index.html">Home</a> | <a href="quiz.html">Take the quiz</a> | <a href="contact.html">Contact</a></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>

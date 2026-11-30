@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Financial literacy: saving, investing, banking and quizzes">
+  <title>Banking | Rupee Basics</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">&#8377; Rupee Basics</a>
+    <button id="menuBtn" class="menu-btn" aria-expanded="false" aria-controls="mainNav">&#9776; Menu</button>
+    <nav id="mainNav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="saving.html">Saving</a></li>
+        <li><a href="investing.html">Investing</a></li>
+        <li><a href="banking.html" class="active" aria-current="page">Banking</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="glossary.html">Glossary</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <button id="themeBtn" class="theme-btn">Dark mode</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Banking concepts</h1>
+      <p>How accounts, payments and loans work, and how to stay safe.</p>
+    </section>
+
+    <section>
+      <h2>Types of bank accounts</h2>
+      <table>
+        <thead><tr><th scope="col">Account</th><th scope="col">Meant for</th><th scope="col">Interest</th></tr></thead>
+        <tbody>
+          <tr><td>Savings account</td><td>Individuals storing money</td><td>Yes</td></tr>
+          <tr><td>Current account</td><td>Businesses with frequent transactions</td><td>Usually none</td></tr>
+          <tr><td>Fixed deposit</td><td>A lump sum for a fixed term</td><td>Yes, usually higher than savings</td></tr>
+          <tr><td>Recurring deposit</td><td>A fixed amount every month</td><td>Yes</td></tr>
+        </tbody>
+      </table>
+      <p class="note">DICGC insures eligible deposits up to &#8377;5 lakh per depositor per bank, including principal and interest.</p>
+    </section>
+
+    <section>
+      <h2>Digital payment methods</h2>
+      <dl>
+        <dt>UPI</dt><dd>Instant transfer from a bank account using a mobile app.</dd>
+        <dt>NEFT</dt><dd>Electronic transfer settled in batches.</dd>
+        <dt>RTGS</dt><dd>Real-time transfer meant for large amounts.</dd>
+        <dt>IMPS</dt><dd>Immediate transfer available at all hours.</dd>
+      </dl>
+    </section>
+
+    <section>
+      <form id="emiForm" class="panel" novalidate>
+        <h2>Loan EMI calculator</h2>
+        <label for="loan">Loan amount (&#8377;)</label>
+        <input type="number" id="loan" min="1" required>
+        <small class="error" id="loanError"></small>
+        <label for="loanRate">Yearly interest rate (%)</label>
+        <input type="number" id="loanRate" min="0" max="50" step="0.1" required>
+        <small class="error" id="loanRateError"></small>
+        <label for="tenure">Tenure (months)</label>
+        <input type="number" id="tenure" min="1" max="360" step="1" required>
+        <small class="error" id="tenureError"></small>
+        <button class="btn" type="submit">Calculate EMI</button>
+        <div id="emiResult" class="result" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <section id="faq">
+      <h2>Safety questions</h2>
+      <button class="faq-q" aria-expanded="false">Should I ever share my OTP or PIN?</button>
+      <div class="faq-a" hidden><p>No. A bank will not ask for your OTP, PIN or password.</p></div>
+      <button class="faq-q" aria-expanded="false">Do I need a UPI PIN to receive money?</button>
+      <div class="faq-a" hidden><p>No. Entering your UPI PIN authorises money going out of your account.</p></div>
+      <button class="faq-q" aria-expanded="false">What if I see a transaction I did not make?</button>
+      <div class="faq-a" hidden><p>Tell your bank immediately, block the card or account access, and report cyber fraud on helpline 1930.</p></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Rupee Basics. A student project for education only, not financial advice.</p>
+    <p><a href="index.html">Home</a> | <a href="quiz.html">Take the quiz</a> | <a href="contact.html">Contact</a></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/calculators.js"></script>
+</body>
+</html>

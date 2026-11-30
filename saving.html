@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Financial literacy: saving, investing, banking and quizzes">
+  <title>Saving | Rupee Basics</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">&#8377; Rupee Basics</a>
+    <button id="menuBtn" class="menu-btn" aria-expanded="false" aria-controls="mainNav">&#9776; Menu</button>
+    <nav id="mainNav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="saving.html" class="active" aria-current="page">Saving</a></li>
+        <li><a href="investing.html">Investing</a></li>
+        <li><a href="banking.html">Banking</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="glossary.html">Glossary</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <button id="themeBtn" class="theme-btn">Dark mode</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Saving fundamentals</h1>
+      <p>Spend less than you earn and give every rupee a job.</p>
+    </section>
+
+    <section>
+      <h2>The 50/30/20 rule</h2>
+      <p>A common starting guide for splitting monthly income. Adjust it to your own situation.</p>
+      <table>
+        <caption>Example for a monthly income of &#8377;30,000</caption>
+        <thead><tr><th scope="col">Category</th><th scope="col">Share</th><th scope="col">Examples</th><th scope="col">Amount</th></tr></thead>
+        <tbody>
+          <tr><td>Needs</td><td>50%</td><td>Rent, food, transport, bills</td><td>&#8377;15,000</td></tr>
+          <tr><td>Wants</td><td>30%</td><td>Movies, eating out, hobbies</td><td>&#8377;9,000</td></tr>
+          <tr><td>Savings</td><td>20%</td><td>Emergency fund, goals</td><td>&#8377;6,000</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="two-col">
+      <form id="budgetForm" class="panel" novalidate>
+        <h2>Budget planner</h2>
+        <label for="income">Monthly income (&#8377;)</label>
+        <input type="number" id="income" min="1" required>
+        <small class="error" id="incomeError"></small>
+        <button class="btn" type="submit">Split my income</button>
+        <div id="budgetResult" class="result" aria-live="polite"></div>
+      </form>
+
+      <form id="goalForm" class="panel" novalidate>
+        <h2>Savings goal calculator</h2>
+        <label for="goal">Target amount (&#8377;)</label>
+        <input type="number" id="goal" min="1" required>
+        <small class="error" id="goalError"></small>
+        <label for="months">Months to reach it</label>
+        <input type="number" id="months" min="1" max="600" step="1" required>
+        <small class="error" id="monthsError"></small>
+        <button class="btn" type="submit">Calculate</button>
+        <div id="goalResult" class="result" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <section>
+      <h2>Good saving habits</h2>
+      <ul>
+        <li>Keep an emergency fund of about 3 to 6 months of expenses.</li>
+        <li>Set up an automatic transfer on the day you are paid.</li>
+        <li>Write down every expense for one month.</li>
+        <li>Wait 24 hours before a non-essential purchase.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Rupee Basics. A student project for education only, not financial advice.</p>
+    <p><a href="index.html">Home</a> | <a href="quiz.html">Take the quiz</a> | <a href="contact.html">Contact</a></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/calculators.js"></script>
+</body>
+</html>

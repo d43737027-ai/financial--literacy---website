@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Financial literacy: saving, investing, banking and quizzes">
+  <title>Contact | Rupee Basics</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">&#8377; Rupee Basics</a>
+    <button id="menuBtn" class="menu-btn" aria-expanded="false" aria-controls="mainNav">&#9776; Menu</button>
+    <nav id="mainNav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="saving.html">Saving</a></li>
+        <li><a href="investing.html">Investing</a></li>
+        <li><a href="banking.html">Banking</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="glossary.html">Glossary</a></li>
+        <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+    <button id="themeBtn" class="theme-btn">Dark mode</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Register and give feedback</h1>
+      <p>Join the learning list or tell us what to improve.</p>
+    </section>
+
+    <section>
+      <form id="contactForm" class="panel" novalidate>
+        <label for="name">Full name</label>
+        <input type="text" id="name" name="name" autocomplete="name">
+        <small class="error" id="nameError"></small>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" autocomplete="email">
+        <small class="error" id="emailError"></small>
+        <label for="phone">Mobile number</label>
+        <input type="tel" id="phone" name="phone" placeholder="10 digits">
+        <small class="error" id="phoneError"></small>
+        <label for="age">Age</label>
+        <input type="number" id="age" name="age">
+        <small class="error" id="ageError"></small>
+        <label for="interest">Main interest</label>
+        <select id="interest" name="interest"><option value="">Select one</option><option>Saving</option><option>Investing</option><option>Banking</option></select>
+        <small class="error" id="interestError"></small>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" maxlength="300"></textarea>
+        <small id="count">0 / 300</small>
+        <small class="error" id="messageError"></small>
+        <label class="inline"><input type="checkbox" id="agree"> I understand this site is for education only</label>
+        <small class="error" id="agreeError"></small>
+        <button class="btn" type="submit">Submit</button>
+        <button class="btn secondary" type="reset">Clear</button>
+        <div id="formResult" class="result" aria-live="polite"></div>
+      </form>
+      <p class="note">This demo does not send or store what you type.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Rupee Basics. A student project for education only, not financial advice.</p>
+    <p><a href="index.html">Home</a> | <a href="quiz.html">Take the quiz</a> | <a href="contact.html">Contact</a></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/validation.js"></script>
+</body>
+</html>

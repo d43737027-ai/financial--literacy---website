@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Financial literacy: saving, investing, banking and quizzes">
+  <title>Investing | Rupee Basics</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">&#8377; Rupee Basics</a>
+    <button id="menuBtn" class="menu-btn" aria-expanded="false" aria-controls="mainNav">&#9776; Menu</button>
+    <nav id="mainNav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="saving.html">Saving</a></li>
+        <li><a href="investing.html" class="active" aria-current="page">Investing</a></li>
+        <li><a href="banking.html">Banking</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="glossary.html">Glossary</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <button id="themeBtn" class="theme-btn">Dark mode</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Investment fundamentals</h1>
+      <p>Investing puts money to work for the long term. Returns are never free of risk.</p>
+    </section>
+
+    <section>
+      <h2>Common options compared</h2>
+      <table>
+        <caption>General features (check current terms before investing)</caption>
+        <thead><tr><th scope="col">Option</th><th scope="col">Risk</th><th scope="col">Liquidity</th><th scope="col">Typical use</th></tr></thead>
+        <tbody>
+          <tr><td>Fixed deposit</td><td>Low</td><td>Medium</td><td>Short-term goals</td></tr>
+          <tr><td>Public Provident Fund</td><td>Low</td><td>Low (long lock-in)</td><td>Long-term saving</td></tr>
+          <tr><td>Mutual funds</td><td>Low to high</td><td>Varies by fund</td><td>Diversified investing</td></tr>
+          <tr><td>Shares</td><td>High</td><td>Usually high</td><td>Long-term growth</td></tr>
+          <tr><td>Gold</td><td>Medium</td><td>Medium to high</td><td>Diversification</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="cards">
+      <article class="card"><h3>Risk and return</h3><p>A higher possible return usually comes with a higher chance of loss.</p></article>
+      <article class="card"><h3>Diversification</h3><p>Spreading money across assets reduces the effect of one poor performer.</p></article>
+      <article class="card"><h3>Compounding</h3><p>Returns can earn further returns, so time makes a large difference.</p></article>
+    </section>
+
+    <section>
+      <form id="sipForm" class="panel" novalidate>
+        <h2>Monthly investment (SIP) growth calculator</h2>
+        <label for="sip">Monthly investment (&#8377;)</label>
+        <input type="number" id="sip" min="1" required>
+        <small class="error" id="sipError"></small>
+        <label for="rate">Assumed yearly return (%)</label>
+        <input type="number" id="rate" min="0" max="30" step="0.1" value="10" required>
+        <small class="error" id="rateError"></small>
+        <label for="years">Years: <output id="yearsOut">10</output></label>
+        <input type="range" id="years" min="1" max="30" value="10">
+        <button class="btn" type="submit">Show growth</button>
+        <div id="sipResult" class="result" aria-live="polite"></div>
+      </form>
+      <table id="sipTable" hidden>
+        <caption>Year-wise growth (illustration only, not guaranteed)</caption>
+        <thead><tr><th scope="col">Year</th><th scope="col">Invested</th><th scope="col">Estimated value</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Rupee Basics. A student project for education only, not financial advice.</p>
+    <p><a href="index.html">Home</a> | <a href="quiz.html">Take the quiz</a> | <a href="contact.html">Contact</a></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/calculators.js"></script>
+</body>
+</html>

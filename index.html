@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Financial literacy: saving, investing, banking and quizzes">
+  <title>Home | Rupee Basics</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">&#8377; Rupee Basics</a>
+    <button id="menuBtn" class="menu-btn" aria-expanded="false" aria-controls="mainNav">&#9776; Menu</button>
+    <nav id="mainNav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+        <li><a href="saving.html">Saving</a></li>
+        <li><a href="investing.html">Investing</a></li>
+        <li><a href="banking.html">Banking</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="glossary.html">Glossary</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <button id="themeBtn" class="theme-btn">Dark mode</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Learn money skills early</h1>
+      <p>Simple lessons on saving, investing and banking, with calculators and quizzes.</p>
+    </section>
+
+    <section>
+      <h2>Choose a topic</h2>
+      <div class="cards">
+        <article class="card"><h3>Saving</h3><p>Budgeting, emergency funds and savings goals.</p><a class="btn" href="saving.html">Start saving</a></article>
+        <article class="card"><h3>Investing</h3><p>Risk, return, diversification and compounding.</p><a class="btn" href="investing.html">Explore investing</a></article>
+        <article class="card"><h3>Banking</h3><p>Accounts, digital payments, loans and safety.</p><a class="btn" href="banking.html">Understand banking</a></article>
+        <article class="card"><h3>Quiz</h3><p>Check what you have learned against the clock.</p><a class="btn" href="quiz.html">Take a quiz</a></article>
+      </div>
+    </section>
+
+    <section class="tip-box">
+      <h2>Money tip</h2>
+      <p id="tipText" aria-live="polite">Pay yourself first: save as soon as you receive money.</p>
+      <button id="tipBtn" class="btn">Show another tip</button>
+    </section>
+
+    <section class="two-col">
+      <article>
+        <h2>Why financial literacy matters</h2>
+        <ul>
+          <li>You can plan spending and avoid unnecessary debt.</li>
+          <li>You are ready for emergencies.</li>
+          <li>You can compare investments before choosing one.</li>
+          <li>You can recognise fraud and protect your money.</li>
+        </ul>
+      </article>
+      <aside>
+        <h2>Learning path</h2>
+        <ol>
+          <li><a href="saving.html">Build a budget</a></li>
+          <li><a href="banking.html">Use a bank account safely</a></li>
+          <li><a href="investing.html">Learn investment basics</a></li>
+          <li><a href="quiz.html">Test yourself</a></li>
+        </ol>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Rupee Basics. A student project for education only, not financial advice.</p>
+    <p><a href="index.html">Home</a> | <a href="quiz.html">Take the quiz</a> | <a href="contact.html">Contact</a></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

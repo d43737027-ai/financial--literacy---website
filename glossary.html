@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Financial literacy: saving, investing, banking and quizzes">
+  <title>Glossary | Rupee Basics</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">&#8377; Rupee Basics</a>
+    <button id="menuBtn" class="menu-btn" aria-expanded="false" aria-controls="mainNav">&#9776; Menu</button>
+    <nav id="mainNav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="saving.html">Saving</a></li>
+        <li><a href="investing.html">Investing</a></li>
+        <li><a href="banking.html">Banking</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="glossary.html" class="active" aria-current="page">Glossary</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <button id="themeBtn" class="theme-btn">Dark mode</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Money glossary (from XML)</h1>
+      <p>These terms are read from data/glossary.xml and added to the table with JavaScript.</p>
+    </section>
+
+    <section>
+      <div class="filters">
+        <label for="search">Search</label>
+        <input type="search" id="search" placeholder="e.g. interest">
+        <label for="category">Category</label>
+        <select id="category"><option value="all">All</option><option>Saving</option><option>Investing</option><option>Banking</option></select>
+      </div>
+      <p id="status" aria-live="polite">Loading terms...</p>
+      <table>
+        <thead><tr><th scope="col">ID</th><th scope="col">Term</th><th scope="col">Category</th><th scope="col">Meaning</th></tr></thead>
+        <tbody id="terms"></tbody>
+      </table>
+      <p><a href="data/glossary.xml">Open the XML file</a> | <a href="data/glossary.xsd">Open the XML schema</a></p>
+    </section>
+
+    <section class="panel">
+      <h2>XML well-formedness checker</h2>
+      <p>Well-formed XML has one root element, matching and properly nested tags, case-sensitive names and quoted attribute values.</p>
+      <label for="xmlInput">XML to check (edit it and try breaking a tag)</label>
+      <textarea id="xmlInput" rows="9" spellcheck="false">&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;glossary&gt;
+  &lt;term id="T01" category="Saving"&gt;
+    &lt;name&gt;Budget&lt;/name&gt;
+    &lt;meaning&gt;A plan for income and spending.&lt;/meaning&gt;
+  &lt;/term&gt;
+&lt;/glossary&gt;</textarea>
+      <button id="checkXml" class="btn" type="button">Check XML</button>
+      <div id="xmlResult" class="result" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Rupee Basics. A student project for education only, not financial advice.</p>
+    <p><a href="index.html">Home</a> | <a href="quiz.html">Take the quiz</a> | <a href="contact.html">Contact</a></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/glossary-data.js"></script>
+  <script src="js/glossary.js"></script>
+</body>
+</html>
